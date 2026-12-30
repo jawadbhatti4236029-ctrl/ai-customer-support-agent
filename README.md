@@ -299,6 +299,8 @@ database details, or credential fields.
 6. **404 Not Found Handler**: Catches invalid API routes and returns a safe JSON error.
 7. **Global Error Handler**: Maps validation, cast, duplicate-key, and parser errors to safe HTTP responses without stacks or database details.
 
+   - [API Documentation](docs/api.md)
+
 ---
 
 ## 🗺️ Roadmap (Upcoming Modules)
